@@ -1,8 +1,14 @@
 # Hi, I'm Andrew 👋
 
-**All in on AI and agentic coding.** Earlier this year I left corporate finance data engineering to practice the skills of a modern **AI-forward solution architect** — orchestrating agents to turn ideas into fast, stable projects that actually ship instead of rotting in a backlog.
+**All in on AI and agentic coding.** 
 
-🤖 Building with the **Anthropic API** &nbsp;•&nbsp; 🦾 Agent-first workflows &nbsp;•&nbsp; ⚡ Fast & stable > slow & perfect
+Earlier this year I left corporate finance data engineering to practice the skills of a modern **AI-forward solution architect** — orchestrating agents to turn ideas into fast, stable projects that actually ship instead of rotting in a backlog.
+
+🤖 Building with the **Anthropic API** &nbsp;•&nbsp; 
+
+🦾 Agent-first workflows &nbsp;•&nbsp; 
+
+⚡ Fast & stable > slow & perfect
 
 ---
 
